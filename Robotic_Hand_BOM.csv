@@ -1,0 +1,34 @@
+﻿Reference,Quantity,Value / Item,Manufacturer,Manufacturer Part Number,Description,EU Supplier,Product URL,Minimum Order Qty,Unit Price (USD),Purchase Cost (USD)
+"C1,C2",2,10uF,KEMET,C1206X106K4RACTU,"Ceramic MLCC, 10 uF 16 V X7R",TME — Poland,https://www.tme.eu/en/details/c1206x106k4rac/mlcc-smd-capacitors/kemet/c1206x106k4ractu/,1,$1.11,$2.22
+C3,1,100nF,Walsin,1206B104J500CT,"Ceramic MLCC, 100 nF 50 V X7R",TME — Poland,https://www.tme.eu/en/details/1206b104j500ct/mlcc-smd-capacitors/walsin/,1,$0.15,$0.15
+C4,1,100uF,Nichicon,UKL1C101MPD,"Electrolytic, 100 uF 16 V, radial",TME — Poland,https://www.tme.eu/en/details/ukl1c101mpd/tht-electrolytic-capacitors/nichicon/,2,$0.50,$1.00
+C5,1,1000uF 10V,Vishay,MAL213664102E3,"Electrolytic, 1000 uF 10 V, low ESR",TME — Poland,https://www.tme.eu/en/details/mal213664102e3/tht-electrolytic-capacitors/vishay/,1,$1.02,$1.02
+C6,1,1uF,Yageo,CC1206KKX7R7BB105,"Ceramic MLCC, 1 uF 16 V X7R",TME — Poland,https://www.tme.eu/en/details/cc1206kkx7r7105/mlcc-smd-capacitors/yageo/cc1206kkx7r7bb105/,1,$0.14,$0.14
+D2,1,LED,Optoflash,OF-SMD2012G,Green SMD indicator LED,TME — Poland,https://www.tme.eu/en/details/of-smd2012g/smd-colour-leds/optoflash/,10,$0.08,$0.80
+F1,1,T8A,Setfuse,SCT520T8A250V,8 A time-lag 5x20 mm fuse,TME — Poland,https://www.tme.eu/en/details/sct520t8a250v/fuses-5x20mm-time-lag/setfuse/,5,$0.32,$1.60
+J1,1,5V DC IN,AMASS,XT30UPB-M,XT30 2-pin vertical PCB power connector,TME — Poland,https://www.tme.eu/en/details/xt30upb-m/dc-power-connectors/amass/,1,$1.00,$1.00
+"J3,J4,J5",3,Conn_01x03,TE Connectivity,825433-3,Straight 1x3 2.54 mm pin header,TME — Poland,https://www.tme.eu/en/details/825433-3/pin-headers/te-connectivity/,1,$0.51,$1.53
+J6,1,Conn_01x05,JST,B5B-XH-A (LF)(SN),Straight 1x5 XH wire-to-board header,TME — Poland,https://www.tme.eu/en/details/b5b-xh-a/raster-signal-connectors-2-50mm/jst/b5b-xh-a-lf-sn/,1,$0.19,$0.19
+J7,1,Conn_01x06,TE Connectivity,825433-6,Straight 1x6 2.54 mm UART header,TME — Poland,https://www.tme.eu/en/details/825433-6/pin-headers/te-connectivity/,1,$1.20,$1.20
+Q1,1,AO4407A,Alpha & Omega Semiconductor,AO4407A,"P-channel MOSFET, SO-8",TME — Poland,https://www.tme.eu/en/details/ao4407a/smd-p-channel-transistors/alpha-omega-semiconductor/,1,$0.87,$0.87
+"R1,R2",2,10k,Yageo,RT0805BRD0710KL,10 kOhm 0805 resistor,TME — Poland,https://www.tme.eu/en/details/rt0805brd0710k/smd-resistors/yageo/rt0805brd0710kl/,1,$0.08,$0.16
+R3,1,1k,Vishay,CRCW08051K00FKEA,1 kOhm 0805 resistor,TME — Poland,https://www.tme.eu/en/details/crcw08051k00fkea/smd-resistors/vishay/,1,$0.09,$0.09
+R4,1,100k,Yageo,RC0805JR-07100KL,100 kOhm 0805 resistor,TME — Poland,https://www.tme.eu/en/details/rc0805jr-07100k/smd-resistors/yageo/rc0805jr-07100kl/,1,$0.06,$0.06
+SW1,1,Reset,Same Sky,TS02-66-60-BK-160-LCR-D,6x6 mm momentary reset switch,TME — Poland,https://www.tme.eu/en/details/ts026660bk160lcrd/microswitches-tact/same-sky/ts02-66-60-bk-160-lcr-d/,1,$0.09,$0.09
+SW3,1,Boot,Same Sky,TS02-66-60-BK-160-LCR-D,6x6 mm momentary boot switch,TME — Poland,https://www.tme.eu/en/details/ts026660bk160lcrd/microswitches-tact/same-sky/ts02-66-60-bk-160-lcr-d/,1,$0.09,$0.09
+SW4,1,MOTOR POWER,Switch Components,RG3-1A-DC-1-B,"SPST ON/OFF power switch, panel mount, 10 A / 24 V DC",TME — Poland,https://www.tme.eu/en/details/rg3-1a-dc-1-b/rocker-switches/switch-components/,1,$2.29,$2.29
+U1,1,ESP32-S3-WROOM-1,Espressif,ESP32-S3-WROOM-1-N8,"ESP32-S3 Wi-Fi/Bluetooth module, 8 MB flash",TME — Poland,https://www.tme.eu/en/details/esp32s3-wrm1-8/iot-wifi-bluetooth-modules/espressif/esp32-s3-wroom-1-n8/,1,$5.29,$5.29
+U2,1,ULN2003A,Texas Instruments,ULN2003ADR,"7-channel Darlington array, SO-16",TME — Poland,https://www.tme.eu/en/details/uln2003adr/drivers-integrated-circuits/texas-instruments/,1,$0.72,$0.72
+U3,1,AP2112K-3.3,Diodes Incorporated,AP2112K-3.3TRG1,"3.3 V LDO regulator, SOT-23-5",TME — Poland,https://www.tme.eu/en/details/ap2112k-3.3trg1/ldo-fixed-voltage-regulators/diodes-incorporated/,1,$0.26,$0.26
+PCB-FAB,1,4-layer PCB fabrication,Eurocircuits,Custom PCB fabrication,PCB only; Eurocircuits quote: EUR 97.80 net / EUR 118.34 gross. USD 128.92 is the quoted gross price converted at 1.0894 USD/EUR.,Eurocircuits — EU,https://www.eurocircuits.com/,1,$128.92,$128.92
+PCBA-ASSEMBLY,1,PCB assembly (PCBA),Eurocircuits,Custom PCBA assembly service,"Professional component placement and soldering on the PCB. Assembly quote not provided; ask whether the quote includes component purchasing. If included, avoid counting BOM component costs twice.",Eurocircuits — EU,https://www.eurocircuits.com/,1,$103.56,$103.56
+SHIP-PARTS,1,Electronics shipping,TME,GLS Romania,Published shipping estimate for one parcel under 2 kg; actual rate set at checkout.,TME — Poland,https://www.tme.eu/ro/how-to-buy/7438/Modalitati-si-costuri-de-livrare/,1,$7.20,$7.20
+SHIP-PCB,1,PCB manufacturing shipping,Eurocircuits,Delivery to Romania,Supplier shipping charge not included in the €118.34 gross PCB quote unless stated on invoice.,Eurocircuits — EU,https://www.eurocircuits.com/,1,,
+CUSTOMS,1,EU customs duty,European Union,Intra-EU movement,0 USD customs duty when goods are dispatched within the EU to Romania. VAT is not a customs duty.,EU suppliers,https://europa.eu/youreurope/citizens/consumers/shopping/vat/index_en.htm,1,$0.00,$0.00
+,,,,,,,,,,
+TOTAL — QUOTED COSTS ONLY,,,,,,,,,,$324.65
+,,,,,,,,,,
+M1,1,DS3225 25kg servo,DS Servo,DS3225,"Shoulder servo, 90° version; 4.8–6.8 V. Retail €42.97 incl. VAT; USD estimate ×1.087.",Plexishop — Italy,https://plexishop.it/en/drivers-and-controllers/9124-servo-ds3225-90-25kg.html,1,46.71,46.71
+M2,1,MG996R 180° servo,OEM,MG996R (ABC-9462),"Elbow servo, 180°, metal gear; retail €10.60 incl. VAT; USD estimate ×1.087.",Anodas — Lithuania,https://www.anodas.lt/en/digital-servo-mg996r-55g-13kg-cm-high-quality-metal-gears,1,11.52,11.52
+M3,1,SG90 180° servo,OEM,SG90 (AN0259),Gripper servo — ALREADY OWNED; no sponsorship purchase requested. Retail reference €3.50.,Anodas — Lithuania,https://www.anodas.lt/en/sg-90-servo-micro-180-en,1,$3.80 ,3.8
+M4,1,28BYJ-48 5V stepper,OpenPlatform,28BYJ-48 (MOT-03480),Rotating-base stepper — ALREADY OWNED; no sponsorship purchase requested. Retail reference €1.90 incl. ULN2003A driver.,Botland — Poland,https://botland.store/stepper-motors/3480-stepper-motor-with-28byj-48-gear-5v01a003nm-with-uln2003a-driver-5903351241458.html,1,$2.17 ,2.17
