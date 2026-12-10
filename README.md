@@ -39,3 +39,7 @@ PCB manufacturing, assembly, firmware development, and physical testing are plan
 - Develop Wi-Fi controls
 - Program the motors
 - Test the movement and gripping capabilities
+
+## Pictures
+
+<img width="793" height="553" alt="Screenshot 2026-12-09 211144" src="https://github.com/user-attachments/assets/d1e8be94-0229-4b08-baf9-abcb491954a6" />
